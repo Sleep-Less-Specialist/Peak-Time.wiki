@@ -17,7 +17,8 @@ Peak-Time은 학습자와 지식 공유자를 연결하는 교육 기반 커피�
 - 관리자 기능(사용자 상태/권한 관리)
 
 ## Architecture
-![System Architecture](https://raw.githubusercontent.com/Sleep-Less-Specialist/Peak-Time/main/images/architecture/system_architecture_after_monitoring.png)
+<img width="1017" height="821" alt="system_architecture_after_monitoring" src="https://github.com/user-attachments/assets/1e0ad3a2-3faa-40be-a817-cc632b63b253" />
+
 
 ## Current Status
 - 단위 테스트 중심 품질 검증 진행
