@@ -1,5 +1,4 @@
-<img width="2321" height="2288" alt="project_erd" src="https://github.com/user-attachments/assets/86bf4982-9ec9-4f04-b6d9-85569895f290" />
-
+<img src="https://github.com/user-attachments/assets/86bf4982-9ec9-4f04-b6d9-85569895f290" width="900" />
 
 ## 페이지 목적
 - Peak-Time의 핵심 도메인 데이터 구조와 관계를 설명합니다.
