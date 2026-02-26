@@ -2,7 +2,7 @@ Peak-Time의 시스템 아키텍처는 단일 서버 기반 운영에서 시작�
 
 ## 1) 현재 전체 인프라 구조
 
-<img width="1017" height="821" alt="system_architecture_after_monitoring" src="https://github.com/user-attachments/assets/fad05643-43cd-400e-8aa0-38f7985d4315" />
+<img width="1000" height="800" alt="system_architecture_after_monitoring" src="https://github.com/user-attachments/assets/fad05643-43cd-400e-8aa0-38f7985d4315" />
 
 ### 구성 요약
 - 클라이언트 요청은 HTTPS로 유입되고, Nginx를 통해 Spring Boot 애플리케이션으로 전달됩니다.
@@ -24,7 +24,7 @@ Peak-Time의 시스템 아키텍처는 단일 서버 기반 운영에서 시작�
 
 ## 2) 미래 전체 인프라 구조(확장 목표)
 
-<img width="1665" height="1321" alt="system_architecture_final" src="https://github.com/user-attachments/assets/8acab85a-e464-4c75-a3dd-5386af2fe77b" />
+<img width="1300" height="1000" alt="system_architecture_final" src="https://github.com/user-attachments/assets/8acab85a-e464-4c75-a3dd-5386af2fe77b" />
 
 ### 구성 요약
 - Load Balancer 뒤에 다수의 애플리케이션 인스턴스를 두고 요청을 분산합니다.
@@ -80,14 +80,14 @@ Peak-Time의 시스템 아키텍처는 단일 서버 기반 운영에서 시작�
 ## 5) Evidence
 
 - 시스템 아키텍처 이미지  
-  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/main/images/architecture/system_architecture_after_monitoring.png
+  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/develop/images/architecture/system_architecture_after_monitoring.png
 - Nginx/HTTPS 운영 문서  
-  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/main/docs/infra/nginx-https.md
+  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/develop/docs/infra/nginx-https.md
 - 앱/DB/Redis 기본 compose  
-  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/main/docker-compose.yml
+  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/develop/docker-compose.yml
 - 모니터링 compose  
-  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/main/monitoring/docker-compose.monitoring.yml
+  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/develop/monitoring/docker-compose.monitoring.yml
 - ELK compose  
-  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/main/logging/docker-compose.elk.yml
+  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/develop/logging/docker-compose.elk.yml
 - Filebeat 설정  
-  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/main/logging/filebeat.yml
+  https://github.com/Sleep-Less-Specialist/Peak-Time/blob/develop/logging/filebeat.yml
