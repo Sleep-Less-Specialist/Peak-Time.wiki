@@ -2,7 +2,6 @@
 
 - [Home](Home)
 - [System Architecture](System-Architecture)
-- [Domain Design](Domain-Design)
 - [Auth and Security](Auth-and-Security)
 - [Payment and Consistency](Payment-and-Consistency)
 - [Realtime Chat](Realtime-Chat)
