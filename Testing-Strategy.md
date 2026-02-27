@@ -29,8 +29,8 @@ Peak-Time은 현재 단위 테스트 중심의 검증 체계를 운영하고 있
 <img width="1275" alt="swagger_ui" src="https://github.com/user-attachments/assets/ea289225-171d-49b5-b02a-9d925d3d5c92" />
 
 ### 접속 경로
-- Local: http://localhost:8080/swagger-ui/index.html
-- OpenAPI JSON: http://localhost:8080/v3/api-docs
+- Local: https://peaktime-edu.xyz/swagger-ui/index.html
+- OpenAPI JSON: https://peaktime-edu.xyz/v3/api-docs
 
 ### 운영 목적
 - 개발/검증 단계에서 엔드포인트 확인 및 요청/응답 구조 점검
